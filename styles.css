@@ -1,0 +1,87 @@
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+h1, h2, h3 {
+  margin: 0 0 8px 0;
+}
+
+p {
+  color: #555;
+  line-height: 1.5;
+}
+
+
+.header {
+  background: #0d6efd;
+  color: white;
+  padding: 16px;
+}
+
+#site-title {
+  font-size: 28px;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+  margin-right: 12px;
+}
+
+.container {
+  padding: 16px;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.mb-24 {
+  margin-bottom: 24px;
+}
+
+.btn {
+  background: #198754;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.badge {
+  display: inline-block;
+  background: #ffeeba;
+  color: #664d03;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.link {
+  color: #0d6efd;
+  text-decoration: underline;
+}
+
+.footer {
+  background: #f8f9fa;
+  color: #333;
+  text-align: center;
+  padding: 12px;
+}
+
+/* Comentarios:
+Usé IDs (#site-title, #home, #productos, #contacto) únicamente en elementos únicos dentro del documento, asegurando que no se repitan en la página.
+
+Definí utilidades (.mb-24, .container) para márgenes y paddings, lo que evita repetir reglas de espaciado y facilita la consistencia visual.
+*/
